@@ -101,7 +101,7 @@ tests:
           - unset MACOSX_DEPLOYMENT_TARGET CMAKE_GENERATOR
           - python run_tests.py python/tests
       # the macOS 26 tier exists to ship the NAX (Metal 4) kernels
-      - if: osx and arm64 and c_stdlib_version == "26.2"
+      - if: osx and arm64 and c_stdlib_version == "26.5"
         then:
           - grep -q steel_gemm_fused_nax $PREFIX/lib/mlx.metallib
 
